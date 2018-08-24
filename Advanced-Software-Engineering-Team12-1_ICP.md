@@ -1,6 +1,9 @@
 # Team_12-1 Lab-1(Installations)
 ## Name: Sai Tejaswi Koppuravuri
 
+Git repositories
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab1/Documentation/Git_online.PNG)
+
 Github_online
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab1/Documentation/Github.PNG)
 Github_desktop
