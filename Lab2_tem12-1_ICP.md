@@ -1,7 +1,6 @@
 # Using Weather API
 
 ## Name: Sai Tejaswi Koppuravuri
-
 ## Class ID: 30
 
 ## Partner Name: Lakshmana Kumar Mettu
@@ -16,7 +15,15 @@ Create a single page application using the bootstrap framework
 
 2. Pass those values and display weather details of the city like temperature and weather condition for next 5 hours.
 
-Initial page: The initial page to take the values of the city name and state code
+Step 1: step 1 is the initial page which shows two text boxes and a submit button
 
-Final Page: The final result display page.
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab2/Documentation/First_web.PNG)
+
+Step 2: step 2 is the page where the values of City name and state code are given
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab2/Documentation/step2_web.PNG)
+
+Step 3: The final result display page.
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab2/Documentation/step3_web.PNG)
 
