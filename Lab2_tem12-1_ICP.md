@@ -72,3 +72,5 @@ Step 3: The final result display page.
 
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab2/Documentation/step3_web.PNG)
 
+**Video Link:**
+[Video URL](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab2/Documentation/Demo_lab2.mp4)
