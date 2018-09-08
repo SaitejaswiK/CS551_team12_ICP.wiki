@@ -1,8 +1,11 @@
 # MashUp Application
 
 Class Id : 30
+
 Name : Sai Tejaswi Koppuravuri
+
 Partner Name: Lakshmana Kumar Mettu
+
 Class Id : 35
 
 **Objective:**
@@ -10,6 +13,7 @@ Class Id : 35
 The main objective of this application is to create a mashup application using two API's. In this lab, we have used two API's called Nutritionix and Watson API.
 
 **Task:**
+
 The task under ICP_3 is:
 
 Make a Mashup application using nutritionix api to display following info :Calories and serving weight in grams, also use Watson Text to speech api to speak out the searched keyword
