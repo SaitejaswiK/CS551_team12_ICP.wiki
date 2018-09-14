@@ -1,6 +1,11 @@
 **Class ID: 30**
 
 **Name: Sai Tejaswi Koppuravuri**
+
+**Partner Class ID: 35**
+
+**Name: Lakshmana Kumar Mettu**
+
 ***
 
 
