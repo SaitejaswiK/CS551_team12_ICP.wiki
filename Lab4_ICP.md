@@ -84,4 +84,27 @@ Spinners provide a quick way to select one value from a set. In the default stat
 
 **Screenshots:**
 
+The login page:
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/SaitejaswiK-Images/Lab4/Documentation/Screenshot_2018-09-14-16-25-58-118_tutorial.cs5551.com.translateapp.png)
+
+If the user gives any wrong information it shows error message as such:
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/SaitejaswiK-Images/Lab4/Documentation/Screenshot_2018-09-14-16-26-21-342_tutorial.cs5551.com.translateapp.png)
+
+Once the user successfully logged in, the translator page is as shown:
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/SaitejaswiK-Images/Lab4/Documentation/Screenshot_2018-09-14-16-27-34-777_tutorial.cs5551.com.translateapp.png)
+
+Once all the fields are given the output is as follows:
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/SaitejaswiK-Images/Lab4/Documentation/Screenshot_2018-09-14-16-28-33-562_tutorial.cs5551.com.translateapp.png)
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/SaitejaswiK-Images/Lab4/Documentation/Screenshot_2018-09-14-16-28-57-182_tutorial.cs5551.com.translateapp.png)
+
+**References:**
+https://medium.com/@hannaholukoye/adding-an-icon-on-a-spinner-on-android-e99c7bc6c180
+
+https://developer.android.com/guide/topics/ui/controls/spinner
+
   
