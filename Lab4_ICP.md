@@ -108,8 +108,9 @@ Once all the fields are given the output is as follows:
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/SaitejaswiK-Images/Lab4/Documentation/Screenshot_2018-09-14-16-28-57-182_tutorial.cs5551.com.translateapp.png)
 
 **References:**
+
 https://medium.com/@hannaholukoye/adding-an-icon-on-a-spinner-on-android-e99c7bc6c180
 
 https://developer.android.com/guide/topics/ui/controls/spinner
 
-  
+ [Video URL](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab4/Documentation/IMG_3618.MOV.mp4)
