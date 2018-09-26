@@ -22,7 +22,7 @@ Initial step is to set up android studio and install required SDK tool. Then gen
 
 **Screenshot:**
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screen%20Shot%202018-09-24%20at%2012.15.20%20AM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab%205/Documentation/Screen%20Shot%202018-09-24%20at%2012.15.20%20AM.png)
 
 One we generate the key, the next step is to add the key to AndroidManifest.xml and then given permissions to the app in the same file.
 
@@ -45,7 +45,7 @@ Inorder to get the location we require the above permissions to be added in the 
 
 **Screenshot:**
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screenshot_2018-09-23-11-01-12-387_com.google.android.packageinstaller.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab%205/Documentation/Screenshot_2018-09-23-11-01-12-387_com.google.android.packageinstaller.png)
 
 
  `   <Button`
@@ -62,7 +62,7 @@ The above code displays the activity of button in order to display location.
 
 **Screenshot:**
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screenshot_2018-09-23-10-58-17-244_com.example.rohithkumar.cameramapsapplication.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab%205/Documentation/Screenshot_2018-09-23-10-58-17-244_com.example.rohithkumar.cameramapsapplication.png)
 
 
 `ActivityCompat.requestPermissions(MyMapsActivity.this,`
@@ -74,7 +74,7 @@ The above part of Code is for requesting permissions ignorer to access the GPS o
 **Screenshot:**
 
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screenshot_2018-09-23-10-58-22-235_com.example.rohithkumar.cameramapsapplication.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab%205/Documentation/Screenshot_2018-09-23-10-58-22-235_com.example.rohithkumar.cameramapsapplication.png)
 
 
 `location =manager.getLastKnownLocation(LocationManager.GPS_PROVIDER);`
@@ -92,6 +92,6 @@ The above part of code is to add the marker point in order to locate the  positi
 
 **Screenshot of the output:**
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screenshot_2018-09-23-10-58-06-183_com.example.rohithkumar.cameramapsapplication.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab%205/Documentation/Screenshot_2018-09-23-10-58-06-183_com.example.rohithkumar.cameramapsapplication.png)
 
 [Video URL](https://drive.google.com/file/d/1lvMSnqLuPoqZHp4m96DqvvbjFwfyBUaT/view?usp=sharing)
