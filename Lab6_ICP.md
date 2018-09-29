@@ -69,3 +69,5 @@ Save all the changes made and run the command _ionic serve_ in the command promp
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/Success.png)
 
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/register.png)
+
+[Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/ice_video_20180929-140452.mp4)
