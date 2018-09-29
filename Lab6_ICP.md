@@ -60,5 +60,12 @@ Save all the changes made and run the command _ionic serve_ in the command promp
 
 **Output Screenshots:**
 
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/Cmd.png)
 
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/Home.png)
 
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/Home1.png)
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/Success.png)
+
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab6/Documentation/register.png)
