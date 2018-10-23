@@ -53,18 +53,18 @@ _Class ID : 35_
 
 * after we insert it, click on the document in the mlab to verify the data
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screen%20Shot%202018-10-21%20at%209.55.38%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab9/Documentation/Screen%20Shot%202018-10-21%20at%209.55.38%20PM.png)
 
 * By this we complete the insertion. Now proceed by searching the content from the document.
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screen%20Shot%202018-10-21%20at%209.55.03%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab9/Documentation/Screen%20Shot%202018-10-21%20at%209.55.03%20PM.png)
 
 **Output screenshots**
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screen%20Shot%202018-10-21%20at%209.56.18%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab9/Documentation/Screen%20Shot%202018-10-21%20at%209.56.18%20PM.png)
 
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screen%20Shot%202018-10-21%20at%209.57.10%20PM.png)
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Screen%20Shot%202018-10-21%20at%209.54.48%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab9/Documentation/Screen%20Shot%202018-10-21%20at%209.57.10%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab9/Documentation/Screen%20Shot%202018-10-21%20at%209.54.48%20PM.png)
 
-[Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/ice_video_20181021-204914.mp4)
+[Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab9/Documentation/ice_video_20181021-204914.mp4)
