@@ -39,12 +39,6 @@ Output:
 
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.46.42%20PM.png)
 
-Validation: 
-
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.46.58%20PM.png)
-
-Output
-
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.47.26%20PM.png)
 
 [Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/ice_video_20181013-173306.mp4)
