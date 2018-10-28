@@ -37,4 +37,4 @@ Output:
 
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-28%20at%2012.54.49%20AM.png)
 
-[Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/ice_video_20181013-173306.mp4)
+[Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/ice_video_20181028-011425.mp4)
