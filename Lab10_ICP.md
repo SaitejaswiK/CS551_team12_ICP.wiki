@@ -46,3 +46,5 @@ Heroku Deployment:
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab10/Documentation/Screen%20Shot%202018-10-28%20at%202.04.11%20PM.png)
 
 [Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab10/Documentation/ice_video_20181028-141930.mp4)
+
+Link for the deployed application: [https://mighty-refuge-29241.herokuapp.com/](https://mighty-refuge-29241.herokuapp.com/)
