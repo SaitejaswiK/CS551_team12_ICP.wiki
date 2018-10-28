@@ -23,22 +23,18 @@ _Class ID: 35_
 
 **Feature:**
 
-When the user is given a month and date the API gives the importance of the particular day.
+When the user gives the details about his/her height and weight, their BMI is calculated. 
 
 **Screenshots:** 
 
-The code written for the main page is as follows which is index.html
+Then BMI API is used inorder to get BMI details given by the user. 
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.45.34%20PM.png)
-
-Then numbers API is used in order to get the importance of the date. 
-
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.46.12%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-28%20at%2012.55.11%20AM.png)
 
 Output:
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.46.42%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-28%20at%2012.46.26%20AM.png)
 
-![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-13%20at%205.47.26%20PM.png)
+![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/Screen%20Shot%202018-10-28%20at%2012.54.49%20AM.png)
 
 [Video Link](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab8/Documentation/ice_video_20181013-173306.mp4)
