@@ -2,7 +2,7 @@
 
 Class Id : 30
 
-Name : Sai Tejaswi Koppuravuri
+Name : Sai Tejaswi K
 
 Partner Name: Lakshmana Kumar Mettu
 
