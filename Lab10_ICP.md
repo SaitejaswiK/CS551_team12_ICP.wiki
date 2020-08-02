@@ -3,7 +3,7 @@
 ## To create a web service and deploy it in Heroku
 
 ***
-_Name : Sai Tejaswi Koppuravuri_
+_Name : Sai Tejaswi K_
 
 _Class ID : 30_
 
