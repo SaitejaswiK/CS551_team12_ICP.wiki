@@ -1,5 +1,5 @@
 # Team_12-1 Lab-1(Installations)
-## Name: Sai Tejaswi Koppuravuri
+## Name: Sai Tejaswi K
 
 Git repositories
 ![](https://github.com/SaitejaswiK/CS551_team12_ICP/blob/master/Lab1/Documentation/Git_online.PNG)
