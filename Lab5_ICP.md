@@ -1,4 +1,4 @@
-**Name: Sai Tejaswi Koppuravuri**
+**Name: Sai Tejaswi K**
 
 **Class ID : 30**
 
