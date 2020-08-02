@@ -5,7 +5,7 @@
 
 ***
 
-_Student Name: Koppuravuri sai Tejaswi_
+_Student Name: K sai Tejaswi_
 
 _Class ID: 30_
 
