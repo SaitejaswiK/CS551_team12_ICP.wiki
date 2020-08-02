@@ -1,6 +1,6 @@
 **Class ID: 30**
 
-**Name: Sai Tejaswi Koppuravuri**
+**Name: Sai Tejaswi K**
 
 **Partner Class ID: 35**
 
