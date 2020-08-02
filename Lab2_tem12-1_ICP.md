@@ -1,6 +1,6 @@
 # Using Weather API
 
-## Name: Sai Tejaswi Koppuravuri
+## Name: Sai Tejaswi K
 ## Class ID: 30
 
 ## Partner Name: Lakshmana Kumar Mettu
