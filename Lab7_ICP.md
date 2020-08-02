@@ -4,7 +4,7 @@
 
 _class Id: 30_
 
-_Student Name: Sai Tejaswi Koppuravuri_
+_Student Name: Sai Tejaswi K_
 
 _Partner class Id: 35_
 
